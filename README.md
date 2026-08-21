@@ -1,3 +1,5 @@
+
+
 # hexapod_kinematics
 ![build](https://github.com/conroy-cheers/hexapod_kinematics/actions/workflows/cmake.yml/badge.svg)
 
@@ -10,6 +12,8 @@ Kinematics implementation derived from [LinuxCNC's `genhexkins`](https://github.
 Requires [Eigen 3](https://gitlab.com/libeigen/eigen).
 
 On Ubuntu this can be installed with `sudo apt-get install libeigen3-dev`.
+
+CMake is also required to build the project.
 
 ## Usage
 
